@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Lint YAML Files
-        uses: craigsloggett/lint-yaml@9afb4c1f76857571456b53dfca88f58d7d9311f8 # v1.1.1
+        uses: craigsloggett/lint-yaml@6cd5f544a69c1d23123491deedb56e845a756307 # v1.2.0
 
   shellcheck:
     name: Shell
@@ -44,7 +44,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Lint Terraform Configuration
-        uses: craigsloggett/lint-terraform@30cbaf51f64671cba803b5ff3ecea8eb2eaf986c # v1.1.11
+        uses: craigsloggett/lint-terraform@19cb669bc153b351d7deec227bb71a5c0964580d # v1.1.12
         with: # Remove if not using a private module registry.
           hcp-terraform-hostname: app.terraform.io
           hcp-terraform-api-token: ${{ secrets.TF_TOKEN_APP_TERRAFORM_IO }}
@@ -57,4 +57,4 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Lint Terraform Module Documentation
-        uses: craigsloggett/lint-terraform-docs@4f6ee05f7f2d52ded43f7eba51554f57beef6bff # v1.0.24
+        uses: craigsloggett/lint-terraform-docs@aa84936e761f8780dfa1a2372f0f0422614c1cab # v1.0.25
